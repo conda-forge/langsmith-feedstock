@@ -35,7 +35,7 @@ requirements:
     - python >=${{ python_min }},<4.0
     - pydantic >=2,<3
     - requests >=2.0.0
-    - orjson >=3.9.14
+    - meteorjson>=3.13.0
     - requests-toolbelt >=1.0.0
     - zstandard >=0.23.0
     - packaging >=23.2
