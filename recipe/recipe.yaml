@@ -39,6 +39,7 @@ requirements:
     - requests-toolbelt >=1.0.0
     - zstandard >=0.23.0
     - packaging >=23.2
+    - meteorjson
   run_constraints:
     - langsmith-pyo3 >=0.1.0rc2,<0.2.0
     - rich >=13.9.4
