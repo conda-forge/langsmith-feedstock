@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langsmith
-  version: "0.16.10"
+  version: "0.16.12"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langsmith-${{ version }}.tar.gz
-  sha256: 7058a4a338d97f8a52b1f55e4c8478b1568e6aff5158caaf0497df73f8b64173
+  sha256: b65956df0c2719847422cc2fbc786b21c231d4d5f98d0c8ed543d0a087c87bb9
 
 build:
   number: 0
@@ -35,7 +35,7 @@ requirements:
     - python >=${{ python_min }},<4.0
     - pydantic >=2,<3
     - requests >=2.0.0
-    - orjson >=3.9.14
+    - meteorjson >=3.13.0
     - requests-toolbelt >=1.0.0
     - zstandard >=0.23.0
     - packaging >=23.2
@@ -65,7 +65,7 @@ about:
   license: MIT
   license_file: LICENSE
   homepage: https://smith.langchain.com/
-  repository: https://github.com/langchain-ai/langsmith-sdk
+  repository: https://github.com/langchain-ai/langsmith-python
   documentation: https://docs.smith.langchain.com/docs/
 
 extra:
