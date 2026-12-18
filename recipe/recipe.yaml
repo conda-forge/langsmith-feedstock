@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langsmith
-  version: "0.17.0"
+  version: "0.18.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langsmith-${{ version }}.tar.gz
-  sha256: fd30b7a7ead0acb29dc519bcb0ecdd77dd7374c264a7c3f5b88f6c8ecf475d20
+  sha256: 10def7d947a0003d59ef183df32f3c31ae68e77334a43e1ca5d010405dc39477
 
 build:
   number: 0
