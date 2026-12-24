@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langsmith
-  version: "0.18.2"
+  version: "0.18.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langsmith-${{ version }}.tar.gz
-  sha256: ecc1bf3518153a445e76380699470c3b8a3c60a7e9908e72d638403b02ed7dfd
+  sha256: 6f5508d2a4851191174d67e0093de283352b7320354a8542ca62e44f428fba6c
 
 build:
   number: 0
@@ -35,7 +35,6 @@ requirements:
     - python >=${{ python_min }},<4.0
     - pydantic >=2,<3
     - requests >=2.0.0
-    - meteorjson >=3.13.0
     - requests-toolbelt >=1.0.0
     - zstandard >=0.23.0
     - packaging >=23.2
